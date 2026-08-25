@@ -1,0 +1,20 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Qt_Debug",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/Debug/QtCudaDemo.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceRoot}",
+            "environment": [],
+            "preLaunchTask": "CMake: Build Debug",
+            "visualizerFile": "c:\\Users\\15651\\AppData\\Roaming\\Code\\User\\workspaceStorage\\a3a9936bc14b4ae84e6bf7b4ebc1595f\\tonka3000.qtvsctools\\qt.natvis.xml"
+        }
+    ]
+}
